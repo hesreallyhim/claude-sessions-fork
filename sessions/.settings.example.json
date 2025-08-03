@@ -1,0 +1,24 @@
+{
+    "hooks": {
+        "Stop": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "source ./.enable-update-hook && if $UPDATE_SESSION_ON_STOP; then echo \"Find the current session file by finding the file in {CLAUDE_PROJECT_DIR}/.claude/sessions whose name matches the name in ${CLAUDE_PROJECT_DIR}/.claude/sessions/.current-session. Review the file contents and append an update to the end with a timestamp and a summary of any significant changes or progress made since the last update (if any).\" 1>&2; fi"
+                    }
+                ]
+            }
+        ],
+        "SubAgentStop": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "source ./.enable-update-hook && if $UPDATE_SESSION_ON_STOP; then echo \"Find the current session file by finding the file in {CLAUDE_PROJECT_DIR}/.claude/sessions whose name matches the name in ${CLAUDE_PROJECT_DIR}/.claude/sessions/.current-session. Review the file contents and append an update to the end with a timestamp and a summary of any significant changes or progress made since the last update (if any).\" 1>&2; fi"
+                    }
+                ]
+            }
+        ]
+    }
+}
